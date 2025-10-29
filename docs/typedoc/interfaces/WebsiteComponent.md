@@ -57,6 +57,8 @@ const trrack = initializeTrrack({
 Revisit.postProvenance(trrack.graph.backend);
 ```
 
+* One gotcha: if you are loading a website via an iframe AND that website has internal use of hotkeys (such as cmd+z or ctrl+c) the user needs to click on the iframed website in order to focus on it. Consider including a prompt for the user to click on in order to force them focus the browser before interacting with it. 
+
 ## Extends
 
 - [`BaseIndividualComponent`](BaseIndividualComponent.md)
